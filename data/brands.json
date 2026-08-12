@@ -1,0 +1,10 @@
+[
+  {"id": "aura", "name": "Aura Skin", "category": "skincare", "monthly_volume_inr": 4200000},
+  {"id": "root", "name": "Root & Ritual", "category": "haircare", "monthly_volume_inr": 3100000},
+  {"id": "petal", "name": "Petal Co.", "category": "bodycare", "monthly_volume_inr": 2800000},
+  {"id": "zenith", "name": "Zenith Active", "category": "sports_nutrition", "monthly_volume_inr": 5100000},
+  {"id": "loom", "name": "Loom Home", "category": "home", "monthly_volume_inr": 1900000},
+  {"id": "mira", "name": "Mira Baby", "category": "baby", "monthly_volume_inr": 2400000},
+  {"id": "volt", "name": "Volt Men", "category": "mens_grooming", "monthly_volume_inr": 2600000},
+  {"id": "sage", "name": "Sage Wellness", "category": "wellness", "monthly_volume_inr": 3300000}
+]
